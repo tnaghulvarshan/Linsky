@@ -1,0 +1,50 @@
+/* Top blue bar */
+.top-bar {
+  background-color: #0071b8;
+  height: 40px;
+  color: white;
+  font-size: 16px;
+}
+
+.brand-text {
+  color: white;
+  font-weight: 500;
+}
+
+.login-text {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.login-text:hover {
+  text-decoration: underline;
+}
+
+/* Profile circle */
+.profile-circle {
+  background-color: green;
+  color: white;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* White navbar links */
+.navbar-nav .nav-link {
+  margin: 0 10px;
+  font-size: 16px;
+  color: black !important;
+}
+
+.logo-text {
+  font-family: 'Courier New', monospace;
+  font-weight: 900;
+  font-size: 22px;
+  letter-spacing: 2px;
+}
